@@ -16,6 +16,12 @@ Welcome to the QDN_Nature_Comms wiki!
 
 [regular_graph_n=20_k=2](https://drive.google.com/file/d/0B92qPSf2Wn1LM2l0OVpvNURSZDQ/view)
 
+[connected_trees_n=18](https://drive.google.com/file/d/0B92qPSf2Wn1LNFlzZUtfd2ZQTDA/view)
+
+[connected_trees_n=20](https://drive.google.com/file/d/0B92qPSf2Wn1LRmpzYkFKcnRPWWM/view)
+
+[connected_trees_n=21](https://drive.google.com/file/d/0B92qPSf2Wn1LVVhnRWJuU2tib0E/view)
+
 [regular_graph_n=20_k=3](https://drive.google.com/file/d/0B92qPSf2Wn1LQnMyTzhjcXlUQm8/view)
 
 [regular_graph_n=20_k=4](https://drive.google.com/file/d/0B92qPSf2Wn1LOTBuMXVuVFEtWGc/view)
